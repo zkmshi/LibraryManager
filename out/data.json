@@ -1,0 +1,111 @@
+[
+  {
+    "reservation_id": 1,
+    "librarian": null,
+    "reader": {
+      "user_id": 2,
+      "first_name": "Иван",
+      "last_name": "Петров",
+      "middle_name": "Сергеевич",
+      "login": "reader",
+      "role": {
+        "role_id": 1,
+        "name": "Читатель"
+      }
+    },
+    "book": {
+      "book_id": 3,
+      "title": "Преступление и наказание",
+      "isbn": "978-5-17-000003-5",
+      "authors": [
+        {
+          "author_id": 2,
+          "first_name": "Фёдор",
+          "last_name": "Достоевский",
+          "middle_name": "Михайлович"
+        }
+      ]
+    },
+    "reserved_at": "2026-11-10 12:30:00",
+    "status": {
+      "status_id": 1,
+      "name": "Активна"
+    }
+  },
+  {
+    "reservation_id": 2,
+    "librarian": {
+      "user_id": 1,
+      "first_name": "Главный",
+      "last_name": "Администратор",
+      "middle_name": null,
+      "login": "admin",
+      "role": {
+        "role_id": 2,
+        "name": "Библиотекарь"
+      }
+    },
+    "reader": {
+      "user_id": 2,
+      "first_name": "Иван",
+      "last_name": "Петров",
+      "middle_name": "Сергеевич",
+      "login": "reader",
+      "role": {
+        "role_id": 1,
+        "name": "Читатель"
+      }
+    },
+    "book": {
+      "book_id": 1,
+      "title": "Война и мир",
+      "isbn": "978-5-17-000001-1",
+      "authors": [
+        {
+          "author_id": 1,
+          "first_name": "Лев",
+          "last_name": "Толстой",
+          "middle_name": "Николаевич"
+        }
+      ]
+    },
+    "reserved_at": "2026-10-20 09:15:00",
+    "status": {
+      "status_id": 2,
+      "name": "Возвращена"
+    }
+  },
+  {
+    "reservation_id": 3,
+    "librarian": null,
+    "reader": {
+      "user_id": 2,
+      "first_name": "Иван",
+      "last_name": "Петров",
+      "middle_name": "Сергеевич",
+      "login": "reader",
+      "role": {
+        "role_id": 1,
+        "name": "Читатель"
+      }
+    },
+    "book": {
+      "book_id": 8,
+      "title": "Мастер и Маргарита",
+      "isbn": "978-5-17-000008-0",
+      "authors": [
+        {
+          "author_id": 5,
+          "first_name": "Михаил",
+          "last_name": "Булгаков",
+          "middle_name": "Афанасьевич"
+        }
+      ]
+    },
+    "reserved_at": "2026-10-25 16:40:00",
+    "status": {
+      "status_id": 3,
+      "name": "Отменена"
+    }
+  }
+]

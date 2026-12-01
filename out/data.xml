@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reservations>
+  <reservation>
+    <reservation_id>1</reservation_id>
+    <librarian />
+    <reader>
+      <user_id>2</user_id>
+      <first_name>Иван</first_name>
+      <last_name>Петров</last_name>
+      <middle_name>Сергеевич</middle_name>
+      <login>reader</login>
+      <role>
+        <role_id>1</role_id>
+        <name>Читатель</name>
+      </role>
+    </reader>
+    <book>
+      <book_id>3</book_id>
+      <title>Преступление и наказание</title>
+      <isbn>978-5-17-000003-5</isbn>
+      <authors>
+        <author>
+          <author_id>2</author_id>
+          <first_name>Фёдор</first_name>
+          <last_name>Достоевский</last_name>
+          <middle_name>Михайлович</middle_name>
+        </author>
+      </authors>
+    </book>
+    <reserved_at>2026-11-10 12:30:00</reserved_at>
+    <status>
+      <status_id>1</status_id>
+      <name>Активна</name>
+    </status>
+  </reservation>
+  <reservation>
+    <reservation_id>2</reservation_id>
+    <librarian>
+      <user_id>1</user_id>
+      <first_name>Главный</first_name>
+      <last_name>Администратор</last_name>
+      <middle_name />
+      <login>admin</login>
+      <role>
+        <role_id>2</role_id>
+        <name>Библиотекарь</name>
+      </role>
+    </librarian>
+    <reader>
+      <user_id>2</user_id>
+      <first_name>Иван</first_name>
+      <last_name>Петров</last_name>
+      <middle_name>Сергеевич</middle_name>
+      <login>reader</login>
+      <role>
+        <role_id>1</role_id>
+        <name>Читатель</name>
+      </role>
+    </reader>
+    <book>
+      <book_id>1</book_id>
+      <title>Война и мир</title>
+      <isbn>978-5-17-000001-1</isbn>
+      <authors>
+        <author>
+          <author_id>1</author_id>
+          <first_name>Лев</first_name>
+          <last_name>Толстой</last_name>
+          <middle_name>Николаевич</middle_name>
+        </author>
+      </authors>
+    </book>
+    <reserved_at>2026-10-20 09:15:00</reserved_at>
+    <status>
+      <status_id>2</status_id>
+      <name>Возвращена</name>
+    </status>
+  </reservation>
+  <reservation>
+    <reservation_id>3</reservation_id>
+    <librarian />
+    <reader>
+      <user_id>2</user_id>
+      <first_name>Иван</first_name>
+      <last_name>Петров</last_name>
+      <middle_name>Сергеевич</middle_name>
+      <login>reader</login>
+      <role>
+        <role_id>1</role_id>
+        <name>Читатель</name>
+      </role>
+    </reader>
+    <book>
+      <book_id>8</book_id>
+      <title>Мастер и Маргарита</title>
+      <isbn>978-5-17-000008-0</isbn>
+      <authors>
+        <author>
+          <author_id>5</author_id>
+          <first_name>Михаил</first_name>
+          <last_name>Булгаков</last_name>
+          <middle_name>Афанасьевич</middle_name>
+        </author>
+      </authors>
+    </book>
+    <reserved_at>2026-10-25 16:40:00</reserved_at>
+    <status>
+      <status_id>3</status_id>
+      <name>Отменена</name>
+    </status>
+  </reservation>
+</reservations>

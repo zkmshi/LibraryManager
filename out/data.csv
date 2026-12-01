@@ -1,0 +1,4 @@
+﻿reservation_id,librarian_user_id,librarian_first_name,librarian_last_name,librarian_middle_name,librarian_login,librarian_role_role_id,librarian_role_name,reader_user_id,reader_first_name,reader_last_name,reader_middle_name,reader_login,reader_role_role_id,reader_role_name,book_book_id,book_title,book_isbn,book_authors_author_id,book_authors_first_name,book_authors_last_name,book_authors_middle_name,reserved_at,status_status_id,status_name
+1,,,,,,,,2,Иван,Петров,Сергеевич,reader,1,Читатель,3,Преступление и наказание,978-5-17-000003-5,2,Фёдор,Достоевский,Михайлович,2026-11-10 12:30:00,1,Активна
+2,1,Главный,Администратор,,admin,2,Библиотекарь,2,Иван,Петров,Сергеевич,reader,1,Читатель,1,Война и мир,978-5-17-000001-1,1,Лев,Толстой,Николаевич,2026-10-20 09:15:00,2,Возвращена
+3,,,,,,,,2,Иван,Петров,Сергеевич,reader,1,Читатель,8,Мастер и Маргарита,978-5-17-000008-0,5,Михаил,Булгаков,Афанасьевич,2026-10-25 16:40:00,3,Отменена
